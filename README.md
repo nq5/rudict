@@ -1,7 +1,7 @@
-## rudict - russian dictionary popup for Anki
+## rudict - Russian dictionary popup for Anki
 
-- double click any russian word on the answer side of a card to look it up
-- shows the lemma, morphological info (case, gender, number, tense, aspect, ..), and wiktionary definitions with example sentences
+- double click any word on the answer side of a card to look it up
+- shows the lemma, Wiktionary definitions with example sentences, and morphological info (case, gender, number, tense, aspect, ...) 
 - adapts to Anki light and dark themes
 
 ### example
