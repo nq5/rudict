@@ -9,9 +9,11 @@
 
 ### how to use
 
-- download the [latest rudict.ankiaddon](https://github.com/nq5/rudict/releases/latest) from the [releases tab](https://github.com/nq5/rudict/releases)
-- in Anki go to Tools > Add-ons > Install from file... and select the .ankiaddon
-- restart Anki
+- install from AnkiWeb [here](https://ankiweb.net/shared/info/1227408997)
+- or install manually:
+  - download the [latest rudict.ankiaddon](https://github.com/nq5/rudict/releases/latest) from the [releases tab](https://github.com/nq5/rudict/releases)
+  - in Anki go to Tools > Add-ons > Install from file... and select the .ankiaddon
+  - restart Anki
 
 ### how to build
 
